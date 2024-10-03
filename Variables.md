@@ -1,5 +1,3 @@
-# Variables
-
 ## Types of Variables 
 
 ### Mutable
