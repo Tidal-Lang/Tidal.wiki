@@ -1,4 +1,3 @@
-# Syntax
 Blue Lagoon Follows a Syntax That is a mix between Python3 and Javascript.
 
 Here is a General File:
