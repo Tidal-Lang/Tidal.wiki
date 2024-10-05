@@ -10,7 +10,7 @@ These statements allow your program to execute code blocks based on certain cond
 
 The `if` keyword is used to check a condition. If the condition evaluates to `true`, the block of code following the `if` statement will be executed.
 
-### Syntax:
+### Syntax
 ```
 if condition {
     /* code to execute if condition is true */
@@ -29,7 +29,7 @@ In this example, since x is greater than 3, the program will output: x is greate
 ## `elif`
 The `elif` keyword (short for "else if") is used to check additional conditions if the previous if or elif condition was false. If the elif condition evaluates to true, its associated block of code will be executed.
 
-### Syntax:
+### Syntax
 ```
 if condition {
     /* code if condition is true */
@@ -51,7 +51,7 @@ Here, y is not less than 5, so the program checks the next condition, y < 15, wh
 ## `else`
 The `else` keyword is used as a fallback when none of the preceding if or elif conditions are true. The block of code following the else statement will be executed if all conditions were false.
 
-### Syntax:
+### Syntax
 ```
 if condition {
     /* code if condition is true */
