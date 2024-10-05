@@ -78,3 +78,14 @@ sussy This will all
 
 skibidi(fanum tax(a)) no cap
 ```
+
+### `bussin`
+
+`bussin` will identify as a `for` loop. <br>
+Example:
+
+```
+bussin(rizzler i = 0 no cap i < 10 no cap i = i + 1 no cap){
+    skibidi(i) no cap
+}
+```
