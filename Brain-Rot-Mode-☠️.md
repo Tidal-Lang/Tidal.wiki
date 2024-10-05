@@ -1,3 +1,80 @@
 Tidal Features a Brain Rot Mode, for the Newer Gen Z Kids, to make coding for them Easier.
 
-To use this Feature, you will need to Rename Your File Extensions to `.br`, which stands for `BrainRot` Mode.
+To use this Feature, you will need to Rename Your File Extensions to `.br`, which stands for `BrainRot` Mode. <br>
+You can write code using the normal syntax in `.br` files, but, you can also write code using the "Improved" Keywords. <br>
+Also, anything that is not in the keywords section, for that you will have to write in the normal syntax. <br>
+<i>PS, when using Brain Rot Mode, you can't define variable names with the keywords given below, as, they will be counted as syntax.</i>
+
+The Preprocessor just Replaces the Keywords of Brain Rot to Normal Keywords.
+
+## Keywords
+Here are the Keywords You can Use Currently:
+
+### `rizzler`
+
+`rizzler` keyword is used to define a mutable variable. <br>
+Example:
+
+```
+rizzer a = 10 no cap
+```
+
+This will define a Mutable Variable `a` with value as an `int` - `10`.
+
+
+### `no cap`
+
+`no cap` is used to end a line in Brain Rot Mode. <br>
+It counts as a replacement to `;`. <br>
+Example: 
+
+```
+rizzer a = 30 no cap
+rizzler b = 23.43 no cap
+```
+
+
+### `sigma`
+
+`sigma` will define a immutable variable. <br>
+Example:
+
+```
+sigma a = 10 no cap
+```
+
+This will define a Immutable Variable `a` with value as an `int` - `10`.
+
+### `skibidi`
+
+`skibidi` works as a replacement of `print()` function. <br>
+Example:
+
+```
+rizzler a = 10 no cap
+skibidi(a) no cap
+```
+
+### `fanum tax`
+
+`fanum tax` works as a replacement of `type()` function. <br>
+Example:
+
+```
+rizzler a = 10 no cap
+skibidi(fanum tax(a)) no cap
+```
+
+### `sussy` and `baka`
+
+`sussy` and `baka` are used to define comments. <br>
+Example:
+
+```
+rizzler a = 10 no cap
+
+sussy This will all
+      be Ignored by the Code baka
+
+skibidi(fanum tax(a)) no cap
+```
