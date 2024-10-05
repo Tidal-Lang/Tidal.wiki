@@ -11,5 +11,8 @@ var b = "hello";
    will be Ignored.*/
 ```
 
-As you can See, the Syntax Follows a Semicolon (`;`) to Mark the End of the Line. <br>
-Also, Comments Follow the Traditional Slash Followed by a Star to Start (`/*`) and the opposite (`*/`) for starting and ending comments.
+## Line Ending
+As you can See, the Syntax Follows a Semicolon (`;`) to Mark the End of the Line. 
+
+## Comments
+Comments Follow the Traditional Slash Followed by a Star to Start (`/*`) and the opposite (`*/`) for starting and ending comments.
