@@ -79,6 +79,8 @@ sussy This will all
 skibidi(fanum tax(a)) no cap
 ```
 
+## Loops
+
 ### `bussin`
 
 `bussin` will identify as a `for` loop. <br>
@@ -87,5 +89,71 @@ Example:
 ```
 bussin(rizzler i = 0 no cap i < 10 no cap i = i + 1 no cap){
     skibidi(i) no cap
+}
+```
+
+### `aura +69420`
+
+`aura +69420` will be replaced by the `break` keyword. <br>
+Example:
+
+```
+bussin(rizzler i = 0 no cap i <= 100 no cap i = i + 1 no cap){
+     aura +69420 no cap
+}
+```
+
+### `aura -69420`
+
+`aura -69420` will be replaced by the `continue` keyword. <br>
+Example:
+
+```
+bussin(rizzler i = 0 no cap i <= 100 no cap i = i + 1 no cap){
+     aura -69420 no cap
+}
+```
+
+## Control Flow
+
+### `drip`
+
+`drip` will be replaced by the `if` keyword. <br>
+Example:
+
+```
+drip (i == 50) {
+     aura +69420 no cap
+}
+```
+
+### `mid`
+
+`mid` will be replaced by the `elif` keyword. <br>
+Example:
+
+```
+drip (i == (50 + 1)) {
+   aura +69420 no cap
+} mid (i == -1) {
+   aura -69420 no cap
+   sussy This Statement will Never be Called. baka
+}
+```
+
+### `nah`
+
+`nah` will be replaced by the `else` keyword. <br>
+Example:
+
+```
+drip (i == (50 + 1)) {
+        aura +69420 no cap
+    } mid (i == -1) {
+        aura -69420 no cap
+        sussy This Statement will Never be Called. baka
+    } nah {
+        b = b + str(i) + " " no cap
+        aura -69420 no cap
 }
 ```
