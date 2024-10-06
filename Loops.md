@@ -17,6 +17,27 @@ for (var i = 0; i < 5; i = i + 1;) {
 }
 ```
 
+## `while` Loop
+The `while` keyword is used to execute a block of code repeatedly as long as a specified condition is true. This loop will check the condition before each iteration, and if the condition is false, it will terminate the loop.
+
+### Syntax
+```
+while (condition) {
+    /* code to execute as long as the condition is true */
+}
+```
+
+Example
+```
+var i = 0;
+while (i < 5) {
+    print(i);
+    i = i + 1;
+}
+```
+
+In this example, the while loop will print the value of i as long as i is less than 5. After each iteration, i is incremented by 1.
+
 # Keywords
 
 ## `break`
