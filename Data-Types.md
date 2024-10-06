@@ -42,3 +42,41 @@ Float can store Decimals.
 var a = 12.34;
 var b = 0.0;
 ```
+
+# Type Casting
+Tidal Supports Dynamic Type Casting, for variables.
+
+## `int()`
+
+Anything inside `int()` will be converted to a `integer` data type.
+
+## `str()`
+
+Anything inside `str()` will be converted to a `string` data type.
+
+## `bool()`
+
+Anything inside `bool()` will be converted to a `bool` data type.
+
+## `float()`
+
+Anything inside `float()` will be converted to a `float` data type.
+
+# Type Comparison
+In Tidal, you can compare between two types like this:
+
+```
+var a = 0;
+
+if (type(a) == int) {
+     /* Code to Run Here */
+} elif (type(a) == float) {
+     /* Code to Run Here */
+} elif (type(a) == bool) {
+     /* Code to Run Here */
+} elif (type(a) == str) {
+     /* Code to Run Here */
+} elif (type(a) == int) {
+     /* Code to Run Here */
+} else {}
+```
