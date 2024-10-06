@@ -92,6 +92,23 @@ bussin(rizzler i = 0 no cap i < 10 no cap i = i + 1 no cap){
 }
 ```
 
+### `yeet`
+
+`yeet` will identify as a `while` loop. <br>
+Example:
+
+```
+rizzler i = 0 no cap
+
+yeet (true) {
+     skibidi(i) no cap
+     i = i + 1 no cap
+     drip (i == 1000) {
+          aura +69420 no cap
+     }
+}
+```
+
 ### `aura +69420`
 
 `aura +69420` will be replaced by the `break` keyword. <br>
