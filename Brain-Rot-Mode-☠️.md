@@ -174,3 +174,21 @@ drip (i == (50 + 1)) {
         aura -69420 no cap
 }
 ```
+
+### `gyatt`
+
+`gyatt` will be replaced by the `true` keyword. <br>
+Example:
+
+```
+sigma b = gyatt no cap
+```
+
+### `diddy`
+
+`diddy` will be replaced by the `false` keyword. <br>
+Example:
+
+```
+rizzler a = diddy no cap
+```
