@@ -43,6 +43,15 @@ var a = 12.34;
 var b = 0.0;
 ```
 
+## Array
+
+Arrays work like Lists in Python.
+
+```
+var a = [12, ["hi", 12], "98"];
+var b = 0.0;
+```
+
 # Type Casting
 Tidal Supports Dynamic Type Casting, for variables.
 
