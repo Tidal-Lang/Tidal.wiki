@@ -192,3 +192,25 @@ Example:
 ```
 rizzler a = diddy no cap
 ```
+
+### `big yikes`
+
+`big yikes` will be replaced by the `func` keyword. <br>
+Example:
+
+```
+big yikes addThem(variable1, variable2) {
+   skibidi ("Variables Added!") no cap
+}
+```
+
+### `spill`
+
+`spill` will be replaced by the `return` keyword. <br>
+Example:
+
+```
+big yikes addThem(variable1, variable2) {
+   spill (variable1 + variable2) no cap
+}
+```
