@@ -10,6 +10,12 @@ print(42);           /* Outputs: 42 */
 print([1,2,3]);     /* Outputs: [1, 2, 3] */
 ```
 
+### `input()`
+
+```
+var x = int(input("Please Enter Value: "));
+```
+
 ### `type()`
 
 ```
