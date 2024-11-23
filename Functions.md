@@ -26,6 +26,25 @@ var text = "hello";
 print(type(text));   /* Outputs: str */
 ```
 
+### `len()`
+
+```
+var string = 42;
+print(len(string));
+```
+
+### `del()`
+
+```
+var x = 42;
+print(x);
+
+del(x);
+
+var x = 10;
+print(x);
+```
+
 ## User Functions
 
 ### Function Definition
