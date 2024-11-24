@@ -1,13 +1,13 @@
 ## Getting Started
 Tidal supports two types of libraries:
 - **Embedded Libraries**: Built into the compiler.
-    - Can Directly Call Functions. Example:
+    - Example:
         ```td
         import(math, embedded);
-        print(sqrt(16));
+        print(math.sqrt(16));
         ````
 - **External Libraries**: Custom `.tdx` files in your project directory.
-    - Will need to Specify Library before Function Call. Example:
+    - Example:
         ```td
         import(mylib, external);
         print(mylib.function());
