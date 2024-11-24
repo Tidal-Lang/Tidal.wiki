@@ -65,6 +65,7 @@ import(math, embedded);
 - `tan(x)`: Tangent function
 - `log(x)`: Natural logarithm
 - `ln(x)`: Natural logarithm (alias)
+- `gcd(x, y)`: Greatest Common Divisor
 
 ## Creating External Libraries
 - Create a file with `.tdx` extension
