@@ -67,6 +67,47 @@ import(math, embedded);
 - `ln(x)`: Natural logarithm (alias)
 - `gcd(x, y)`: Greatest Common Divisor
 
+### System Library
+Import using:
+```
+import(sys);
+```
+Or explicitly:
+```
+import(sys, embedded);
+```
+
+#### Constants
+
+- `PLATFORM`: Current platform ("windows", "linux", "darwin", or "unknown")
+- `ARGV`: Command line arguments array
+- `EXECUTABLE`: Path to current executable
+- `VERSION`: Tidal version
+- `PATH_SEP`: Platform-specific path separator
+- `MAXSIZE`: Maximum integer size
+- `OS_NAME`: Operating system name
+- `ARCH`: System architecture
+- `PATH`: System PATH as array
+
+#### Functions
+
+Process Functions:
+- `exit(code)`: Exit program with status code
+- `getpid()`: Get current process ID
+
+Environment Functions:
+- `getenv(name)`: Get environment variable value
+- `setenv(name, value)`: Set environment variable
+- `unsetenv(name)`: Remove environment variable
+
+Path Functions:
+- `getcwd()`: Get current working directory
+- `abspath(path)`: Get absolute path
+
+Platform Functions:
+- `getloadavg()`: Get system load averages (Unix only)
+- `getsizeof(obj)`: Get approximate size of object
+
 ## Creating External Libraries
 - Create a file with `.tdx` extension
 - Define functions:

@@ -10,6 +10,17 @@ The Preprocessor just Replaces the Keywords of Brain Rot to Normal Keywords.
 ## Keywords
 Here are the Keywords You can Use Currently:
 
+### `boogey`
+`boogey` keyword can be used to import a library. <br>
+Example:
+
+```
+boogey(math);
+```
+
+Check the [Libraries](https://github.com/Tidal-Lang/Tidal/wiki/Libraries) Page for more information.
+
+
 ### `rizzler`
 
 `rizzler` keyword is used to define a mutable variable. <br>
