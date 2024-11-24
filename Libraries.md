@@ -1,5 +1,3 @@
-# Tidal Libraries Documentation
-
 ## Getting Started
 Tidal supports two types of libraries:
 - **Embedded Libraries**: Built into the compiler.
