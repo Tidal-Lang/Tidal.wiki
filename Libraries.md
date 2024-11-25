@@ -35,10 +35,25 @@ import(math, embedded);
 ```
 This will ensure that you are importing the right library.
 
+### Run Functions
+
+To Run Functions using the Above Syntax, You will need to first specify the library name, followed by the function.
+
+Example:
+```
+import(math, embedded);
+
+print(math.PI);
+```
+
+The only exception to this is, the `std()` library, because that will be added to the global scope, and does not
+need to be prepended by the library name. You cannot prepend it, or else it will give an error.
+
 ## Embedded Library List
 
 ### Standard Library
-The `std` library is automatically imported in every Tidal program. No explicit import needed.
+The `std` library is automatically imported in every Tidal program. No explicit import needed. <br>
+Check out the inbuilt functions in this library in the [Built In Functions](https://github.com/Tidal-Lang/Tidal/wiki/Functions#built-in-functions) Page.
 
 ### Math Library
 Import using:
