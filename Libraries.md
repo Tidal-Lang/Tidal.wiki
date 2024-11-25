@@ -180,6 +180,7 @@ impl MyLib {
     }
 }
 ```
+Check out the [Developers](https://github.com/Tidal-Lang/Tidal/wiki/For-Developers) Wiki page for more information.
 
 ### Contributing
 - Add your library to `src/libs/mod.rs`
