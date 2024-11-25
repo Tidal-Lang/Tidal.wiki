@@ -81,6 +81,10 @@ import(math, embedded);
 - `log(x)`: Natural logarithm
 - `ln(x)`: Natural logarithm (alias)
 - `gcd(x, y)`: Greatest Common Divisor
+- `sqrt(x)`: Square Root
+- `ceil(x)`
+- `floor(x)`
+- `round(x)`
 
 ### System Library
 Import using:
