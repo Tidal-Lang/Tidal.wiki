@@ -123,6 +123,35 @@ Platform Functions:
 - `getloadavg()`: Get system load averages (Unix only)
 - `getsizeof(obj)`: Get approximate size of object
 
+### OS Library
+Import using:
+```
+import(os);
+```
+Or explicitly:
+```
+import(os, embedded);
+```
+
+#### Constants
+
+- `name`: Operating system name ("nt" for Windows, "posix" for Unix)
+- `linesep`: System line separator ("\r\n" for Windows, "\n" for Unix)
+
+#### Functions
+
+File Operations:
+- `makedirs(path)`: Create directory and all parent directories
+- `removedirs(path)`: Remove directory and its empty parent directories
+- `rename(src, dst)`: Rename file or directory
+- `remove(path)`: Remove a file
+- `listdir(path?)`: List directory contents (defaults to current directory)
+- `chdir(path)`: Change current working directory
+- `exists(path)`: Check if path exists
+- `isfile(path)`: Check if path is a file
+- `isdir(path)`: Check if path is a directory
+- `system(cmd)`: Execute system command, returns exit code
+
 ## Creating External Libraries
 - Create a file with `.tdx` extension
 - Define functions:
