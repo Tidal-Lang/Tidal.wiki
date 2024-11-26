@@ -176,4 +176,4 @@ File Operations:
 
 ## Creating an Embedded Library
 
-Please Check Out the [Libraries Secion]() in the Developers Page.
+Please Check Out the [Libraries Secion](https://github.com/Tidal-Lang/Tidal/wiki/For-Developers#libraries) in the Developers Page.
