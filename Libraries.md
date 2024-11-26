@@ -1,6 +1,6 @@
 ## Getting Started
 Tidal supports two types of libraries:
-- **Embedded Libraries**: Built into the compiler.
+- **Embedded Libraries**: Built into the compiler. (Ship with the Compiled Tidal Library, no External Files Needed.)
     - Example:
         ```td
         import(math, embedded);
@@ -176,66 +176,4 @@ File Operations:
 
 ## Creating an Embedded Library
 
-### Prerequirements
-- Rust (High).
-- Cargo Toolchain
-
-### Setup
-- Fork the [Tidal Repository](https://github.com/Tidal-Lang/Tidal)
-- Create new file in `src/libs/`
-
-### Library Structure
-```rs
-use super::Library;
-use crate::error::Error;
-use crate::parser::Value;
-use std::collections::HashMap;
-
-pub struct MyLib {
-    functions: HashMap<String, Box<dyn Fn(Vec<Value>) -> Result<Value, Error>>>,
-    constants: HashMap<String, Value>,
-}
-
-impl Library for MyLib {
-    fn get_function(&self, name: &str) -> Option<&Box<dyn Fn(Vec<Value>) -> Result<Value, Error>>> {
-        self.functions.get(name)
-    }
-
-    fn get_constant(&self, name: &str) -> Option<&Value> {
-        self.constants.get(name)
-    }
-}
-
-impl MyLib {
-    pub fn new() -> Self {
-        let mut lib = MyLib {
-            functions: HashMap::new(),
-            constants: HashMap::new(),
-        };
-        lib.register_functions();
-        lib.register_constants();
-        lib
-    }
-
-    fn register_functions(&mut self) {
-        self.functions.insert("example".to_string(), Box::new(|args| {
-            Ok(Value::Null)
-        }));
-    }
-
-    fn register_constants(&mut self) {
-        self.constants.insert("CONSTANT".to_string(), Value::Number(42));
-    }
-}
-```
-Check out the [Developers](https://github.com/Tidal-Lang/Tidal/wiki/For-Developers) Wiki page for more information.
-
-### Contributing
-- Add your library to `src/libs/mod.rs`
-- Update `Environment::new()` in interpreter.rs
-- Create pull request with:
-    - Library implementation
-    - Documentation (In this Wiki Page).
-    - Example usage
-    - Test cases
-- Remember to follow Rust best practices and include proper error handling. 
+Please Check Out the [Libraries Secion]() in the Developers Page.

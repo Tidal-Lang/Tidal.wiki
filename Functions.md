@@ -157,4 +157,5 @@ func add(x, y) {
 }
 
 var sum = add(5, 3);
+print(type(sum));
 ```

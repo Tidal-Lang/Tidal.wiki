@@ -2,6 +2,10 @@
 
 This page provides technical documentation for developers who want to understand or contribute to Tidal's codebase.
 
+## Prerequirements
+- Rust (High).
+- Cargo Toolchain
+
 ## Architecture Overview
 
 Tidal is implemented in Rust and follows a traditional compiler/interpreter architecture:
@@ -48,7 +52,79 @@ Errors are centralized in `error.rs` with the `Error` enum covering:
 - IO errors
 - Library-related errors
 
-## Build Tidal
-
+## Build 
 - For Windows: `cargo build --release`
 - For Unix: `cargo build --release --features unix`
+
+## Libraries
+
+### Setup
+- Fork the [Tidal Repository](https://github.com/Tidal-Lang/Tidal)
+- Create new file in `src/libs/`
+
+### Library Structure
+```rs
+use super::Library;
+use crate::error::Error;
+use crate::parser::Value;
+use std::collections::HashMap;
+
+pub struct MyLib {
+    functions: HashMap<String, Box<dyn Fn(Vec<Value>) -> Result<Value, Error>>>,
+    constants: HashMap<String, Value>,
+}
+
+impl Library for MyLib {
+    fn get_function(&self, name: &str) -> Option<&Box<dyn Fn(Vec<Value>) -> Result<Value, Error>>> {
+        self.functions.get(name)
+    }
+
+    fn get_constant(&self, name: &str) -> Option<&Value> {
+        self.constants.get(name)
+    }
+}
+
+impl MyLib {
+    pub fn new() -> Self {
+        let mut lib = MyLib {
+            functions: HashMap::new(),
+            constants: HashMap::new(),
+        };
+        lib.register_functions();
+        lib.register_constants();
+        lib
+    }
+
+    fn register_functions(&mut self) {
+        self.functions.insert("example".to_string(), Box::new(|args| {
+            Ok(Value::Null)
+        }));
+    }
+
+    fn register_constants(&mut self) {
+        self.constants.insert("CONSTANT".to_string(), Value::Number(42));
+    }
+}
+```
+Check out the [Developers](https://github.com/Tidal-Lang/Tidal/wiki/For-Developers) Wiki page for more information.
+
+### Contributing
+- Add your library to `src/libs/mod.rs`
+- Update `Environment::new()` in interpreter.rs
+- Create pull request with:
+    - Library implementation
+    - Documentation (In this Wiki Page).
+    - Example usage
+    - Test cases
+- Remember to follow Rust best practices and include proper error handling. 
+
+## Brain Rot Mode Overview ☠️
+
+The Brain Rot Mode is a Simple Replace Function at `main.rs`.
+
+### Details
+
+- Located in `main.rs` as `preprocess_skibidi()`
+- Uses HashMap for token replacement
+- Preserves whitespace and special characters
+- Maintains line numbers for error reporting
