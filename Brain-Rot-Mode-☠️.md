@@ -32,6 +32,17 @@ rizzer a = 10 no cap
 
 This will define a Mutable Variable `a` with value as an `int` - `10`.
 
+### `be`
+
+`be` keyword will be replaced by the `=` assigner. <br>
+Example:
+
+```
+rizzer a be 10 no cap
+```
+
+This will define a Mutable Variable `a` with value as an `int` - `10`.
+
 
 ### `no cap`
 
@@ -103,15 +114,15 @@ bussin(rizzler i = 0 no cap i < 10 no cap i = i + 1 no cap){
 }
 ```
 
-### `yeet`
+### `spill`
 
-`yeet` will identify as a `while` loop. <br>
+`spill` will identify as a `while` loop. <br>
 Example:
 
 ```
 rizzler i = 0 no cap
 
-yeet (true) {
+spill (true) {
      skibidi(i) no cap
      i = i + 1 no cap
      drip (i == 1000) {
@@ -211,17 +222,17 @@ Example:
 
 ```
 big yikes addThem(variable1, variable2) {
-   skibidi ("Variables Added!") no cap
+   skibidi (variable1 + variable2) no cap
 }
 ```
 
-### `spill`
+### `yeet`
 
-`spill` will be replaced by the `return` keyword. <br>
+`yeet` will be replaced by the `return` keyword. <br>
 Example:
 
 ```
 big yikes addThem(variable1, variable2) {
-   spill (variable1 + variable2) no cap
+   yeet (variable1 + variable2) no cap
 }
 ```
