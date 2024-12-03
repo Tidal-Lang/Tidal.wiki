@@ -24,5 +24,34 @@ To Run Tidal from Anywhere, You will need to add it to the PATH. Follow these st
 11. Now, Paste the Folder Location of the Folder where you downloaded the Tidal Binary.
 12. Click on `Ok` < `Ok` < `Apply`.
 13. Restart your Computer.
+14. To Update, just Download the latest binary, and replace the binary in the parent folder.
 
 There! Now, you should be able to use the command - `td` from anywhere!
+
+### Add to PATH (Linux Shell)
+
+To Run Tidal from Anywhere, You will need to add it to the PATH. Follow these steps:
+
+1. Download the Binary.
+2. Store it in a Place where it wont get deleted.
+3. Copy the Path to that folder.
+4. Run this Command:
+    ```bash
+    nano ~/.bashrc
+    ```
+5. A file should open in the Terminal. Add this to the bottom of the file:
+    ```bash
+    export PATH="/PATH/TO/TIDAL:$PATH"
+    ```
+    (Remember to Replace the Path, to where you downloaded the binary.)
+    (Also, this should point to the parent folder of the binary.)
+6. Press `Ctrl + X` then `Y` then `Enter` to save.
+7. Now, Reload the Bash. To do that, run this command:
+    ```bash
+    source ~/.bashrc
+    ```
+8. Thats it! Now, you can Run Tidal from Anywhere:
+    ```bash
+    td
+    ```
+9. To Update, just Download the latest binary, and replace the binary in the parent folder.
