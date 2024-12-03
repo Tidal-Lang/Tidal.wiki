@@ -182,6 +182,53 @@ File Operations:
 - `remove(path)`: Delete file at path
 - `rename(old_path, new_path)`: Rename/move file from old path to new path
 
+### Memory Library
+Import using:
+```
+import(mem);
+```
+Or explicitly:
+```
+import(mem, embedded);
+```
+
+#### Constants
+
+- `POINTER_SIZE`: Size of a pointer in bytes
+- `MAX_INT`: Maximum integer value
+- `MIN_INT`: Minimum integer value
+- `ALIGNMENT_MAX`: Maximum memory alignment
+- `WORD_SIZE`: System word size in bytes
+- `CACHE_LINE`: CPU cache line size (64 bytes)
+- `PAGE_SIZE`: Memory page size (4096 bytes)
+
+#### Functions
+
+**Memory Inspection:**
+
+- `sizeof(obj)`: Get raw size of object in bytes
+- `getsizeof(obj)`: Get total size including overhead
+- `getalign(obj)`: Get memory alignment of object
+- `id(obj)`: Get memory address of object
+- `getrefcount(obj)`: Get reference count of object
+- `allocated()`: Get memory allocation statistics as [total_allocated, total_blocks]
+
+**Memory Analysis:**
+
+- `meminfo(arr)`: Get array memory info as [length, capacity, total_bytes, ref_count]
+- `fraginfo(arr)`: Get array fragmentation info as [wasted_slots, fragmentation_percentage]
+- `memrange(arr)`: Get array memory address range as [start_addr, end_addr]
+- `memdiff(obj1, obj2)`: Get memory distance between objects
+- `isshared(obj)`: Check if object has multiple references
+- `sharemem(arr1, arr2)`: Check if arrays share same memory
+
+**Memory Management:**
+
+- `deepcopy(obj)`: Create deep copy of object
+- `shrink(arr)`: Shrink array capacity to fit current size
+- `reserve(arr, n)`: Pre-allocate array capacity for n additional elements
+- `is(obj1, obj2)`: Check if objects are same instance
+
 ## Creating External Libraries
 - Create a file with `.tdx` extension
 - Define functions:
