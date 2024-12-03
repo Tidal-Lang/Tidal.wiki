@@ -1,11 +1,5 @@
 # Mathematical Operators
 
-- `+`
-- `-`
-- `*`
-- `/`
-
-
 ## Addition (`+`)
 
 Addition Can Be Performed On Integers, and Floats.
@@ -44,7 +38,8 @@ print(b);
 ```
 
 ## Division (`/`)
-Division is used between Integers and Floats. Returns `float` as a Data Type.
+Division is used between Integers and Floats.<br>
+Returns `float` as a Data Type.
 
 ```
 var a = 10;
@@ -98,4 +93,18 @@ print(a % b);
 - `+` (plus)
 - `-` (minus)
 - `!` (not)
-- `=` (set)
+- `=` (set / assign)
+
+# Slicing
+
+Slicing allows you to extract parts of arrays or strings using the syntax:
+`array[start:stop:step]`
+
+- `start`: Starting index (optional, defaults to 0 for positive step, or length-1 for negative step)
+- `stop`: Ending index (optional, defaults to length for positive step, or -1 for negative step)
+- `step`: Step size (optional, defaults to 1)
+
+All indices support negative numbers to count from the end of the sequence.
+
+Examples:
+```

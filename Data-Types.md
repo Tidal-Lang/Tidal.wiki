@@ -1,9 +1,4 @@
-Blue Lagoon Currently Supports the Following Data Types:
-
-1. Integer
-2. String
-3. Null
-4. Float
+Tidal Currently Supports the Following Data Types:
 
 
 ## Integer
@@ -49,7 +44,6 @@ Arrays work like Lists in Python.
 
 ```
 var a = [12, ["hi", 12], "98"];
-var b = 0.0;
 ```
 
 # Type Casting
