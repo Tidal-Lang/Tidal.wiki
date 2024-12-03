@@ -156,6 +156,32 @@ File Operations:
 - `isdir(path)`: Check if path is a directory
 - `system(cmd)`: Execute system command, returns exit code
 
+### IO Library
+Import using:
+```
+import(io);
+```
+Or explicitly:
+```
+import(io, embedded);
+```
+
+#### Functions
+
+File Operations:
+- `open(path, mode)`: Open file with specified mode:
+    - `"r"`: Read only
+    - `"w"`: Write only (creates/truncates)
+    - `"w+"`: Read and write (creates/truncates)
+    - `"a"`: Append only (creates)
+    - `"a+"`: Read and append (creates)
+- `write(path, content)`: Write content to a file (overwrites existing content)
+- `read(path)`: Read entire file content as string
+- `append(path, content)`: Append content to end of file
+- `exists(path)`: Check if file exists at path
+- `remove(path)`: Delete file at path
+- `rename(old_path, new_path)`: Rename/move file from old path to new path
+
 ## Creating External Libraries
 - Create a file with `.tdx` extension
 - Define functions:
