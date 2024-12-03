@@ -26,6 +26,21 @@ var text = "hello";
 print(type(text));   /* Outputs: str */
 ```
 
+### `eval()`
+Works on: String containing valid Tidal code<br>
+Returns: Result of evaluating the code<br>
+Notes:
+- Code runs in the current scope - can access existing variables
+- Can evaluate expressions and statements
+- Variables created inside `eval()` are not accessible outside
+- Returns the last evaluated expression's value
+- Throws an error if code is invalid
+
+```
+var result = eval("5 + 3");
+print(result);    /* Outputs: 8 */
+```
+
 ### `len()`
 
 ```
