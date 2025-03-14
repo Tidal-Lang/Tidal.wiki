@@ -55,3 +55,8 @@ To Run Tidal from Anywhere, You will need to add it to the PATH. Follow these st
     td
     ```
 9. To Update, just Download the latest binary, and replace the binary in the parent folder.
+
+
+## Get Started
+
+Have a look at the [Get Started](https://github.com/Tidal-Lang/Tidal/wiki/Get-Started) Page.
