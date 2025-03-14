@@ -1,4 +1,4 @@
-[https://tidal.pranavv.site](https://tidal.pranavv.site)
+[https://tidal.pranavv.co.in](https://tidal.pranavv.co.in)
 
 Welcome to the wiki. <br>
 **Tidal** is a **Programming Language** made by [Pranav Verma](https://github.com/PranavVerma-droid).
